@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Distraction Remover",
+  "version": "1.0",
+  "description": "Removes YouTube recommended videos and comments using DOM manipulation",
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
